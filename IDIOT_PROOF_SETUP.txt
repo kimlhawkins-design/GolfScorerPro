@@ -1,0 +1,68 @@
+GOLF SCORER PRO - SESSION 1 SETUP
+
+DO NOT put this inside your old golfscorer-main folder.
+This is a NEW project.
+
+STEP 1 - DOWNLOAD AND UNZIP
+1. Download GolfScorerPro_Session1.zip
+2. Right-click the zip file
+3. Click Extract All
+4. Put the extracted folder on your Desktop
+5. You should now have a folder called GolfScorerPro_Session1
+
+STEP 2 - OPEN THE RIGHT FOLDER IN VS CODE
+1. Open VS Code
+2. Click File
+3. Click Open Folder
+4. Select the folder called GolfScorerPro_Session1
+5. Click Select Folder
+
+IMPORTANT:
+The terminal path should end with:
+GolfScorerPro_Session1
+
+It should NOT say:
+golfscorer-main\golfscorer
+
+STEP 3 - INSTALL
+In the VS Code terminal type this exactly:
+
+npm install
+
+Press Enter.
+Wait until it finishes. It may take a few minutes.
+
+STEP 4 - RUN THE APP
+In the terminal type:
+
+npm run dev
+
+Press Enter.
+
+STEP 5 - OPEN THE APP
+The terminal will show something like:
+
+Local: http://localhost:5173/
+
+Hold Ctrl and click that link.
+
+STEP 6 - TEST
+You should see:
+- Golf Scorer Pro home screen
+- Wodonga Golf Club selected
+- Albury Commercial, Howlong and Thurgoona course cards
+- 18 hole preview
+- GPS panel
+
+STEP 7 - STOP THE APP
+In the terminal press:
+
+Ctrl + C
+
+Then press Y if it asks.
+
+GITHUB LATER
+When you are happy, I will show you how to put this exact folder into GitHub.
+
+NETLIFY LATER
+After GitHub, I will show you how to connect the GitHub repo to Netlify.

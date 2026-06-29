@@ -1,0 +1,62 @@
+PHASE 2 INSTALL — GOLF SCORER PRO
+
+You already have GitHub and Netlify connected. This update adds the real scoring screen.
+
+DO THIS EXACTLY:
+
+1. Download GolfScorerPro_Session2.zip from ChatGPT.
+
+2. Right-click the ZIP and choose Extract All.
+
+3. Open the extracted folder.
+
+4. You will see files like:
+   - src
+   - package.json
+   - index.html
+   - README.md
+
+5. Open your existing GolfScorerPro project folder on your computer.
+   This is the folder you already connected to GitHub Desktop.
+
+6. Copy everything from the extracted Session 2 folder into your existing GolfScorerPro folder.
+
+7. Windows will ask if you want to replace files.
+   Click YES / REPLACE.
+
+8. Open GitHub Desktop.
+
+9. You should see changed files.
+
+10. In Summary, type:
+    Phase 2 scoring screen
+
+11. Click:
+    Commit to main
+
+12. Click:
+    Push origin
+
+13. Netlify will automatically deploy.
+
+14. Wait about 1 minute, then open your Netlify website.
+
+WHAT TO TEST:
+
+- Pick Wodonga Golf Club
+- Click Start a round
+- Add players
+- Start scoring
+- Use the + and - buttons
+- Change from Stableford to Stroke
+- Tap different holes in the scorecard
+- Check leaderboard updates
+
+IF SOMETHING GOES WRONG:
+
+Send ChatGPT a screenshot of:
+- the browser error, or
+- the Netlify deploy log, or
+- the VS Code Problems tab
+
+Do not delete your GitHub project. We can fix it.
